@@ -1,7 +1,7 @@
 {
   "latest": {
-    "version": "18.57950.0",
-    "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.0/Claude-c454c0e7492ac348b5559823b4551e6815654124.pkg",
+    "version": "18.57950.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.1/Claude-26d9be8bf6768a2be5278b66ded4d120ac7240a7.pkg",
     "date": "2026-12-08"
   },
   "1.19367.0": {
@@ -378,6 +378,10 @@
   },
   "18.57950.0": {
     "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.0/Claude-c454c0e7492ac348b5559823b4551e6815654124.pkg",
+    "date": "2026-12-08"
+  },
+  "18.57950.1": {
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.1/Claude-26d9be8bf6768a2be5278b66ded4d120ac7240a7.pkg",
     "date": "2026-12-08"
   }
 }
